@@ -1,0 +1,51 @@
+name: medication_reminder
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Cupertino Icons for iOS-style icons
+  cupertino_icons: ^1.0.8
+
+  # Supabase for backend
+  supabase_flutter: ^2.5.6
+
+  # Local notifications
+  flutter_local_notifications: ^17.0.0
+
+  # State management
+  provider: ^6.1.2
+
+  # Timezone support
+  timezone: ^0.9.4
+  permission_handler: ^12.0.1
+  flutter_dotenv: ^6.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  android_intent_plus: ^6.0.0
+
+
+flutter:
+  uses-material-design: true
+
+  # Assets
+  assets:
+    - .env
+
+  # Uncomment and add your fonts here if needed
+  # fonts:
+  #   - family: Schyler
+  #     fonts:
+  #       - asset: fonts/Schyler-Regular.ttf
+  #       - asset: fonts/Schyler-Italic.ttf
+  #         style: italic
